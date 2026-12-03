@@ -8,7 +8,7 @@
 
 <br><br>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-navy-0b0d12?style=for-the-badge&logo=vercel&logoColor=c6ff4a&labelColor=0b0d12&color=c6ff4a)](https://portfolio-navy-zeta-pnjh2sc9tf.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-alam--showkat-0b0d12?style=for-the-badge&logo=vercel&logoColor=c6ff4a&labelColor=0b0d12&color=c6ff4a)](https://alam-showkat.vercel.app)
 [![lemoGamePad](https://img.shields.io/badge/lemoGamePad-ultimate-0b0d12?style=for-the-badge&logo=android&logoColor=c6ff4a&labelColor=0b0d12&color=6ee7ff)](https://alamshowkatdar.github.io/lemoGamePad-ultimate/)
 [![GitHub](https://img.shields.io/badge/GitHub-Alamshowkatdar-0b0d12?style=for-the-badge&logo=github&logoColor=white&labelColor=0b0d12&color=a78bfa)](https://github.com/Alamshowkatdar)
 
@@ -132,7 +132,7 @@ likes      tools that work without accounts, cloud lock-in, or extra hardware
 
 <div align="center">
 
-**[portfolio](https://portfolio-navy-zeta-pnjh2sc9tf.vercel.app)** · **[lemoGamePad docs](https://github.com/Alamshowkatdar/lemoGamePad-ultimate/tree/main/docs)** · **[all repos](https://github.com/Alamshowkatdar?tab=repositories)**
+**[portfolio](https://alam-showkat.vercel.app)** · **[lemoGamePad docs](https://github.com/Alamshowkatdar/lemoGamePad-ultimate/tree/main/docs)** · **[all repos](https://github.com/Alamshowkatdar?tab=repositories)**
 
 <sub>Building small, useful things — local-first, open source, no unnecessary cloud.</sub>
 
