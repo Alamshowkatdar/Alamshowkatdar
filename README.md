@@ -72,6 +72,16 @@ Offline-first GST billing, purchases, inventory, and payroll for real business w
 
 ---
 
+## More builds
+
+- **[igi2-mobile](https://github.com/Alamshowkatdar/igi2-mobile)** — unofficial Android launcher and mission companion for Project I.G.I. 2: Covert Strike
+- **[igi-mobile](https://github.com/Alamshowkatdar/igi-mobile)** — offline Android shell for the Project I.G.I. browser port
+- **[MybillingApp](https://github.com/Alamshowkatdar/MybillingApp)** — offline-first GST invoicing and factory operations
+- **[bspwm](https://github.com/Alamshowkatdar/bspwm)** — my Arch Linux tiling setup
+- **[Alamshowkatdar.github.io](https://github.com/Alamshowkatdar/Alamshowkatdar.github.io)** — the project portfolio site
+
+---
+
 ## Stack
 
 <div align="center">
