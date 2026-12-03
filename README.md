@@ -106,6 +106,18 @@ likes      tools that work without accounts, cloud lock-in, or extra hardware
   <img src="https://streak-stats.demolab.com?user=Alamshowkatdar&hide_border=true&background=0B0D12&ring=C6FF4A&fire=C6FF4A&currStreakLabel=C6FF4A&sideLabels=C9CED8&currStreakNum=F4F5F7&sideNums=F4F5F7&dates=8B949E" alt="GitHub streak" />
 </div>
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alamshowkatdar/Alamshowkatdar/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Alamshowkatdar/Alamshowkatdar/output/snake.svg">
+  <img alt="My contribution graph, eaten by a snake" src="https://raw.githubusercontent.com/Alamshowkatdar/Alamshowkatdar/output/snake-dark.svg" width="100%">
+</picture>
+
+<sub>Snake regenerates every night from real contributions.</sub>
+
+</div>
+
 ---
 
 <div align="center">
