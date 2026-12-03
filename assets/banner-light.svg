@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Alam Showkat — Android and Rust developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f9f9f6"/>
+      <stop offset="1" stop-color="#eef0ea"/>
+    </linearGradient>
+    <linearGradient id="name" x1="64" y1="0" x2="720" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0c0e12"/>
+      <stop offset="0.58" stop-color="#0c0e12"/>
+      <stop offset="1" stop-color="#5a960a"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5a960a"/>
+      <stop offset="0.5" stop-color="#0891b2"/>
+      <stop offset="1" stop-color="#6d28d9"/>
+    </linearGradient>
+    <radialGradient id="glowLime" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#84cc16" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#84cc16" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#0c0e12" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+  <circle cx="960" cy="60" r="280" fill="url(#glowLime)"/>
+  <circle cx="1130" cy="280" r="240" fill="url(#glowViolet)"/>
+  <rect x="0" y="0" width="4" height="300" fill="url(#bar)"/>
+
+  <g font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="64" y="126" font-size="62" font-weight="700" letter-spacing="-2.5" fill="url(#name)">ALAM SHOWKAT</text>
+    <text x="67" y="170" font-size="16" letter-spacing="6" fill="#586070">ANDROID · RUST · LOCAL-FIRST</text>
+    <line x1="67" y1="198" x2="640" y2="198" stroke="#0c0e12" stroke-opacity="0.10"/>
+    <text x="67" y="232" font-size="15" fill="#6b7280" letter-spacing="0.3">github.com/Alamshowkatdar</text>
+    <text x="67" y="258" font-size="15" fill="#6b7280" letter-spacing="0.3">lemoGamePad · QrDrop · BlueKit</text>
+
+    <g transform="translate(78 276)" font-size="12" letter-spacing="2.4" fill="#5a960a">
+      <circle cx="0" cy="-4" r="4" fill="#5a960a"/>
+      <text x="16" y="0">BUILDING IN PUBLIC</text>
+    </g>
+  </g>
+
+  <g transform="translate(990 150)">
+    <circle r="96" fill="none" stroke="#0c0e12" stroke-opacity="0.08"/>
+    <circle r="72" fill="none" stroke="#0c0e12" stroke-opacity="0.06" stroke-dasharray="2 7"/>
+    <g fill="none" stroke-width="1.5">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="26s" repeatCount="indefinite"/>
+      <ellipse rx="96" ry="36" stroke="#0891b2" stroke-opacity="0.6"/>
+      <circle cx="96" cy="0" r="4" fill="#0891b2" stroke="none"/>
+    </g>
+    <g fill="none" stroke-width="1.5">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="19s" repeatCount="indefinite"/>
+      <ellipse rx="36" ry="96" stroke="#6d28d9" stroke-opacity="0.5"/>
+      <circle cx="0" cy="-96" r="4" fill="#6d28d9" stroke="none"/>
+    </g>
+    <g fill="none" stroke-width="1.5">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="32s" repeatCount="indefinite"/>
+      <ellipse rx="96" ry="96" stroke="#5a960a" stroke-opacity="0.25" stroke-dasharray="3 9"/>
+    </g>
+    <circle r="7" fill="#5a960a"/>
+    <circle r="16" fill="#5a960a" fill-opacity="0.12"/>
+  </g>
+</svg>
