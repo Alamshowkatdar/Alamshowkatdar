@@ -14,8 +14,9 @@
 
 <br>
 
-I build **local-first** tools that turn everyday hardware into useful devices.<br>
-Android phones as gamepads. Bluetooth HID remotes. Offline billing. No cloud required.
+**Alam Showkat** ([@Alamshowkatdar](https://github.com/Alamshowkatdar)) builds **local-first** tools that turn everyday hardware into useful devices.<br>
+Android phones as gamepads. Bluetooth HID remotes. Offline billing. No cloud required.<br><br>
+Portfolio: <a href="https://alam-showkat.vercel.app/">alam-showkat.vercel.app</a>
 
 </div>
 
